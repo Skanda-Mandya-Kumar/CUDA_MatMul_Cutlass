@@ -1,0 +1,1 @@
+Global DRAM feeds L2 and SM-local caches/shared memory. Shared memory is explicitly managed by threads in the tiled kernel. Registers hold accumulators. Coalescing, reuse, synchronization and bank conflicts influence performance. The naive kernel repeatedly requests operands; caching may reduce physical DRAM traffic. The ideal traffic estimate is not a measured bandwidth counter.
