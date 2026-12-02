@@ -1,0 +1,1 @@
+CUDA compilation and GPU execution have not yet been verified. The Tensor Core path targets SM80-compatible hardware and CUTLASS 2.x-style device GEMM API. This is a projection GEMM benchmark, not an LLM runtime, fused attention kernel, KV-cache manager or custom physical systolic accelerator. No measured speedup or TFLOPS is claimed.
