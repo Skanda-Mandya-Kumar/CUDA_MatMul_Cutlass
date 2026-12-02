@@ -1,0 +1,1 @@
+Ideal bytes = input_bytes*(M*K+K*N)+4*M*N for beta=0 and FP32 output, assuming each input is fetched once and output written once. Ideal intensity = 2*M*N*K / bytes. Roofline bound is min(peak compute, bandwidth*intensity). Actual traffic includes reloads, cache effects and epilogue behavior; use profiler counters to validate.
