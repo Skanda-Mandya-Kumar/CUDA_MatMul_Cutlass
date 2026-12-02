@@ -1,0 +1,1 @@
+Sweep tile8, tile16 and tile32 for FP32 CUDA; compare tensor64 and tensor128 separately for FP16. Record latency, throughput, occupancy, register usage, shared-memory usage and DRAM traffic. Larger tiles can improve reuse while reducing parallelism or residency. Small M can underfill the grid. Choose configurations using measured latency per shape, not a universal winner.
