@@ -1,0 +1,1 @@
+Decode often uses one token per sequence per step, so M can be small. Weight reuse across tokens is lower and memory bandwidth can dominate. Batching increases M and may improve arithmetic intensity. KV-cache reads and attention add separate costs. Prefill tends toward larger GEMMs but actual bottlenecks depend on shape, hardware, precision and implementation.
