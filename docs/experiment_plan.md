@@ -1,0 +1,1 @@
+First validate small aligned and irregular shapes. Compare FP32 naive versus tiled versus SIMT; separately compare FP16 Tensor Core tiles. Sweep M across decode and prefill shapes while holding N and K fixed. Use Nsight to explain performance differences. Report failed configurations and do not infer speedups without measurements.
