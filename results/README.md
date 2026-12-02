@@ -1,0 +1,1 @@
+Store actual sweep CSV files locally. Report device, driver, toolkit, CUTLASS version, clocks, shape, precision, latency, TFLOPS, sampled error and profiler counters. No synthetic benchmark results are supplied.
