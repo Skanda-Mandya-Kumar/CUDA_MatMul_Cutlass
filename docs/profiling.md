@@ -1,0 +1,1 @@
+Use scripts/profile.sh to capture one post-warmup launch. Inspect Speed Of Light, Memory Workload Analysis, Occupancy, Scheduler Statistics and Warp State Statistics. Metric availability varies by GPU and Nsight version. Check Tensor Core activity, memory throughput, eligible warps and stall reasons; avoid treating occupancy alone as performance.
